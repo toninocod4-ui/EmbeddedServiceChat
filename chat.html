@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Demo Einstein Bot</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        color: #032d60;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      h1 {
+        font-size: 1.8em;
+        margin-bottom: 20px;
+      }
+
+      p {
+        font-size: 1em;
+        color: #4b5563;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Demo del Bot Einstein</h1>
+    <p>Puoi interagire con il bot cliccando sull’icona in basso a destra.</p>
+
+<script type='text/javascript'>
+	function initEmbeddedMessaging() {
+		try {
+			embeddedservice_bootstrap.settings.language = 'it'; // For example, enter 'en' or 'en-US'
+
+			embeddedservice_bootstrap.init(
+				'00DfZ0000000l29',
+				'Chatbot_Kimbo',
+				'https://kimbo2024--kimbodev.sandbox.my.site.com/ESWChatbotKimbo1728380752141',
+				{
+					scrt2URL: 'https://kimbo2024--kimbodev.sandbox.my.salesforce-scrt.com'
+				}
+			);
+		} catch (err) {
+			console.error('Error loading Embedded Messaging: ', err);
+		}
+	};
+</script>
+<script type='text/javascript' src='https://kimbo2024--kimbodev.sandbox.my.site.com/ESWChatbotKimbo1728380752141/assets/js/bootstrap.min.js' onload='initEmbeddedMessaging()'></script>
+ 
+  </body>
+</html>
